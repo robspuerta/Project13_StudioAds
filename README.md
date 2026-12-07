@@ -1,0 +1,55 @@
+# Studio Ads
+
+An AI video-ad studio run by one person and two agents.
+
+<p align="center">
+  <img src="assets/studio-ads-reel.gif" width="270" alt="Clips from four AI-generated Christmas ads: three for TequePops and one for Parfait">
+  <br>
+  <sub>Spec ads made by the studio. Watch them with sound: <a href="https://robspuerta.github.io/reference-assets/">TequePops Christmas trilogy</a> · <a href="https://robspuerta.github.io/reference-assets/parfait/">Parfait Christmas spot</a></sub>
+</p>
+
+## Context
+**It started with vertical dramas.** Short serialized fiction made for the phone is one of the fastest-growing formats in entertainment, and the new text-to-video models made it possible to produce it without a camera crew. That was my first bet. It ran for weeks and shipped nothing, but it showed me what the models could and couldn't do, and those failures became the first rules of the pipeline.
+
+**Then I pivoted to commercial video ads.** Each drama episode cost two to three times a 30-second commercial, and dramas are a consumer play, while ads are B2B with a clear buyer. Brands that invest in video ads spend $5,000 or more per production on actors, locations, lighting, sound and editing. Those brands are the long-term target.
+
+**To test the idea, I started small.** Before going after the bigger fish, I needed proof. Small and medium businesses are more open to giving feedback, so they were the place to iterate on real reactions and collect testimonials before scaling up.
+
+## Two agents
+1. **VideoToPrompt** studies successful video ads and reverse-engineers them into structured prompts, building a library of what works.
+2. **PromptToVideo** researches a brand (fonts, colors, current ads, and whether the goal is awareness or conversion), finds its decision makers, applies the library to generate new ads, and publishes them to a review page for the brand.
+
+```mermaid
+flowchart LR
+    A[Successful ads] --> B(VideoToPrompt)
+    B --> C[(Library of<br>good practices)]
+    D[Brand assets<br>and goals] --> E(PromptToVideo)
+    C --> E
+    E --> F[Review page<br>for the brand]
+    E -. every error .-> G[Evals and<br>acceptance criteria]
+    G -.-> E
+```
+
+Voice-over, music, sound effects and the end card are added in post. I keep the decisions that matter: the concept, image approval before any video is generated, the final cut, and every message sent to a brand.
+
+## My Role
+- **Hands-on from the first day.** Before working for any brand, I re-made a proven holiday ad from a large fast-food chain. With a known-good target, every gap pointed at the step of the pipeline that caused it.
+- **Every error became an eval.** I logged each failure and turned it into an eval case and an acceptance criterion, which the pipeline used to check its own output in the next round. Knowledge compounded instead of starting from zero.
+- **Faster every round.** The rule was simple: each experiment had to beat the last one. The first ad took 3 days. A few rounds later, a new concept went from idea to cut in the same day. When one ad got slower, I added an earlier review step instead of accepting it.
+- **Cheap drafts, expensive finals.** Ideas were tested as low-resolution drafts, and full resolution was paid for only after approval. Draft costs kept going down as the rules removed retries.
+
+## Going to the brands
+I screened 19 local businesses and kept the ones actively running video ads. Then I made ads for them for free and shared them with their decision makers: show the value first, ask later. TequePops received a Christmas trilogy (dinner, night and morning of the same family) and Parfait a Christmas spot. The feedback on quality was positive.
+
+## What I learned
+There is real potential here, and it grows every month as cheaper and better models launch. Production is no longer the hard part. The core is choosing the right brand and the style that matches its audience.
+
+One signal points the way. Realistic scenes still feel slightly off, while productions a camera can't shoot (a jump into a volcano, the bottom of the ocean, creatures that don't exist) land much better. AI fits the productions that are expensive or impossible, not as a replacement for ordinary ones.
+
+## Impact
+- **5 finished ads**, from 3 days to same day per ad.
+- **About $25 per finished 30-second ad**, against $5,000+ for a traditional production.
+- **Spec ads shared with 2 brands**, with positive feedback on quality.
+
+---
+[Back to Robin's profile](https://github.com/robspuerta)
