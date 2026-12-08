@@ -20,14 +20,25 @@ An AI video-ad studio run by one person and two agents.
 2. **PromptToVideo** researches a brand (fonts, colors, current ads, and whether the goal is awareness or conversion), finds its decision makers, applies the library to generate new ads, and publishes them to a review page for the brand.
 
 ```mermaid
-flowchart LR
-    A[Successful ads] --> B(VideoToPrompt)
-    B --> C[(Library of<br>good practices)]
-    D[Brand assets<br>and goals] --> E(PromptToVideo)
-    C --> E
-    E --> F[Review page<br>for the brand]
-    E -. every error .-> G[Evals and<br>acceptance criteria]
-    G -.-> E
+flowchart TB
+    subgraph R["Reverse engineer ads"]
+        direction LR
+        A[Successful ads] --> B(VideoToPrompt) --> C[(Library of<br>good practices)]
+    end
+    subgraph N["New ad generation"]
+        direction TB
+        subgraph row[" "]
+            direction LR
+            D[Brand assets<br>and goals] --> E(PromptToVideo) --> F[Review page<br>for the brand]
+        end
+        row <-. learning loop .-> G[Evals and<br>acceptance criteria]
+    end
+    R -- good practices --> N
+    classDef agent fill:#1f6feb,stroke:#0b3d91,stroke-width:2px,color:#fff,font-weight:bold
+    classDef section fill:none,stroke:#8b949e,stroke-width:1.5px,font-weight:bold
+    class B,E agent
+    class R,N section
+    style row fill:none,stroke:none
 ```
 
 **Note:** For consistency, each agent had their Evals to define what a "good" and "bad" results were. Also, specific Skills, for example, "post-prod-skill" to add Voice-over, music, sound effects and the end card. I was the "human in the loop," making the decisions that matter: concept and image approvals, the final cut, and every message sent to a brand.
