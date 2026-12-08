@@ -20,34 +20,42 @@ An AI video-ad studio run by one person and two agents.
 2. **PromptToVideo** researches a brand (fonts, colors, current ads, and whether the goal is awareness or conversion), finds its decision makers, applies the library to generate new ads, and publishes them to a review page for the brand.
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph R["Reverse engineer ads"]
-        direction LR
-        A[Successful ads] --> B(VideoToPrompt) --> C[(Library of<br>good practices)]
+        direction TB
+        subgraph r1[" "]
+            direction LR
+            A[Successful ads] --> B(VideoToPrompt) --> C[(Library of<br>good practices)]
+        end
+        r1 <-. learning loop .-> G1[Evals and<br>acceptance criteria]
     end
     subgraph N["New ad generation"]
         direction TB
-        subgraph row[" "]
+        subgraph r2[" "]
             direction LR
-            D[Brand assets<br>and goals] --> E(PromptToVideo) --> F[Review page<br>for the brand]
+            D[Brand assets<br>and goals] --> E(PromptToVideo) --> F[Video Ads<br>for the Brand]
         end
-        row <-. learning loop .-> G[Evals and<br>acceptance criteria]
+        r2 <-. learning loop .-> G2[Evals and<br>acceptance criteria]
     end
     R -- good practices --> N
+
     classDef agent fill:#1f6feb,stroke:#0b3d91,stroke-width:2px,color:#fff,font-weight:bold
+    classDef evals font-size:11px
     classDef section fill:none,stroke:#8b949e,stroke-width:1.5px,font-weight:bold
     class B,E agent
+    class G1,G2 evals
     class R,N section
-    style row fill:none,stroke:none
+    style r1 fill:none,stroke:none
+    style r2 fill:none,stroke:none
 ```
 
-**Note:** For consistency, each agent had their Evals to define what a "good" and "bad" results were. Also, specific Skills, for example, "post-prod-skill" to add Voice-over, music, sound effects and the end card. I was the "human in the loop," making the decisions that matter: concept and image approvals, the final cut, and every message sent to a brand.
+**Note:** For consistency, each agent had its own evals to define what "good" and "bad" results looked like. Each agent also had specific skills, for example, "post-prod-skill" to add voice-over, music, sound effects and the end card. I was the "human in the loop," making the decisions that matter: concept and image approvals, the final cut, and every message sent to a brand.
 
 ## My Role
-- **Research and Pivoting.** Identified new business cases within growing markets, their audiences, and value propositions to overcome a niched problem. Got hands-on work by conducting rapid experiments with specific purposes and iterating based on results 
+- **Research and Pivoting.** Found new business cases in growing markets and defined their audiences and value propositions. Got hands-on early with rapid, purpose-driven experiments, iterating on the results.
 - **Every error became an eval.** I logged each failure, turned it into an eval case, and added it as an acceptance criterion which the pipeline used to check its own output in the next round. **Knowledge compounded** instead of starting from zero.
-- **Faster every round.** The rule was simple: each experiment had to beat the last one and teach me something new. The first ad took over a week with bad result, then 3 days, and a few rounds later, a new concept went from idea to published in the same day with surprisingly good quality. 
-- **Real problems, real feedback** Once a decent quality was achieved, the main goal was getting feedback to iterate with it. 
+- **Faster every round.** The rule was simple: each experiment had to beat the last one and teach me something new. The first ad took over a week with a bad result, then 3 days, and a few rounds later, a new concept went from idea to published in the same day with surprisingly good quality.
+- **Real problems, real feedback.** Once a decent quality was achieved, the main goal was getting real feedback to iterate on.
 
 ## Going to the brands
 I screened 19 local businesses and kept the ones actively running video ads. Then I made ads for them for free and shared them with their decision makers: show the value first, ask later. TequePops received a Christmas trilogy (dinner, night, and morning with the same family), and Parfait received a Christmas spot. The feedback on quality was positive.
