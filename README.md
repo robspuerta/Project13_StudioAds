@@ -33,18 +33,18 @@ flowchart LR
 **Note:** For consistency, each agent had their Evals to define what a "good" and "bad" results were. Also, specific Skills, for example, "post-prod-skill" to add Voice-over, music, sound effects and the end card. I was the "human in the loop," making the decisions that matter: concept and image approvals, the final cut, and every message sent to a brand.
 
 ## My Role
-- **Hands-on from the first day.** Before working for any brand, I re-made a proven holiday ad from a large fast-food chain. With a known-good target, every gap pointed at the step of the pipeline that caused it.
-- **Every error became an eval.** I logged each failure and turned it into an eval case and an acceptance criterion, which the pipeline used to check its own output in the next round. **Knowledge compounded** instead of starting from zero.
+- **Research and Pivoting.** Identified new business cases within growing markets, their audiences, and value propositions to overcome a niched problem. Got hands-on work by conducting rapid experiments with specific purposes and iterating based on results 
+- **Every error became an eval.** I logged each failure, turned it into an eval case, and added it as an acceptance criterion which the pipeline used to check its own output in the next round. **Knowledge compounded** instead of starting from zero.
 - **Faster every round.** The rule was simple: each experiment had to beat the last one and teach me something new. The first ad took over a week with bad result, then 3 days, and a few rounds later, a new concept went from idea to published in the same day with surprisingly good quality. 
-- **Cheap drafts, expensive finals.** Ideas were tested as low-resolution drafts, and full resolution was paid for only after approval. Draft costs kept going down as the rules removed retries.
+- **Real problems, real feedback** Once a decent quality was achieved, the main goal was getting feedback to iterate with it. 
 
 ## Going to the brands
 I screened 19 local businesses and kept the ones actively running video ads. Then I made ads for them for free and shared them with their decision makers: show the value first, ask later. TequePops received a Christmas trilogy (dinner, night, and morning with the same family), and Parfait received a Christmas spot. The feedback on quality was positive.
 
 ## What I learned
-There is real potential here, and it grows every month as cheaper and better models launch. Production is no longer the hard part. The core is choosing the right brand and the style that matches its audience.
+There is real potential here, and it grows every month as cheaper and better models launch. Production is no longer the hard part. The core is choosing the right brand and the style that matches its audience and the AI production capacity.
 
-One signal points the way. Realistic scenes still feel slightly off, while productions a camera can't shoot (a jump into a volcano, the bottom of the ocean, creatures that don't exist) land much better. AI fits the productions that are expensive or impossible, not as a replacement for ordinary ones.
+One signal points the way. Realistic scenes still feel slightly off, while productions a camera can't shoot (a jump into a volcano, the bottom of the ocean, creatures that don't exist) land much better. AI fits expensive or impossible productions, not as a replacement for ordinary ones.
 
 ## Impact
 - **5 finished ads**, from over a week to same-day per ad.
