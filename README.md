@@ -76,5 +76,21 @@ One signal points the way. Realistic scenes still feel slightly off, while produ
   <tr><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/881d5188-d04b-4da7-b12d-8a94ce1749f5" width="250" controls></video></td><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/badfbc53-6a61-445d-8fd9-1519187d7b59" width="250" controls></video></td><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/f86126e0-1cfd-4583-a9dc-0917e3a02d48" width="250" controls></video></td></tr>
 </table>
 
+
+
+https://github.com/user-attachments/assets/909f8626-59c1-4c79-83df-7d96a03d842a
+
+
+
+
+https://github.com/user-attachments/assets/c85c414f-0179-4604-8e30-e10c7fac838d
+
+
+
+https://github.com/user-attachments/assets/39e9d9ab-542e-44d7-bd33-17a722ab6e79
+
+
+
+
 ---
 [Back to Robin's profile](https://github.com/robspuerta)
