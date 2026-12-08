@@ -8,6 +8,11 @@ An AI video-ad studio run by one person and two agents.
   <sub>Spec ads made by the studio. Watch them with sound: <a href="https://robspuerta.github.io/reference-assets/">TequePops Christmas trilogy</a> · <a href="https://robspuerta.github.io/reference-assets/parfait/">Parfait Christmas spot</a></sub>
 </p>
 
+<table>
+  <tr><th>Christmas dinner (TequePops)</th><th>Christmas night (TequePops)</th><th>Even aunt likes it (Parfait)</th></tr>
+  <tr><td><video src="https://raw.githubusercontent.com/robspuerta/Project13_StudioAds/main/assets/kfca01_edit_v8_480p.mp4" width="250" controls muted></video></td><td><video src="https://raw.githubusercontent.com/robspuerta/Project13_StudioAds/main/assets/st01_film_v6_480p.mp4" width="250" controls muted></video></td><td><video src="https://raw.githubusercontent.com/robspuerta/Project13_StudioAds/main/assets/m06-edit_v3_audio_v1_480p.mp4" width="250" controls muted></video></td></tr>
+</table>
+
 ## Context
 **It started with vertical dramas.** Short serialized fiction made for the phone is one of the fastest-growing formats in entertainment, and the new text-to-video models made it possible to produce it without a camera crew. That was my first bet. Fast iteration showed me what the models could and couldn't do, and those failures became the first rules of the pipeline.
 
