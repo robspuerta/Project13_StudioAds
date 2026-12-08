@@ -9,9 +9,9 @@ An AI video-ad studio run by one person and two agents.
 </p>
 
 ## Context
-**It started with vertical dramas.** Short serialized fiction made for the phone is one of the fastest-growing formats in entertainment, and the new text-to-video models made it possible to produce it without a camera crew. That was my first bet. It ran for weeks and shipped nothing, but it showed me what the models could and couldn't do, and those failures became the first rules of the pipeline.
+**It started with vertical dramas.** Short serialized fiction made for the phone is one of the fastest-growing formats in entertainment, and the new text-to-video models made it possible to produce it without a camera crew. That was my first bet. Fast iteration showed me what the models could and couldn't do, and those failures became the first rules of the pipeline.
 
-**Then I pivoted to commercial video ads.** Each drama episode cost two to three times a 30-second commercial, and dramas are a consumer play, while ads are B2B with a clear buyer. Brands that invest in video ads spend $5,000 or more per production on actors, locations, lighting, sound and editing. Those brands are the long-term target.
+**Then I pivoted to commercial video ads.** Each drama episode needed to be 90 seconds long, costing three times a 30-second commercial, and dramas are a consumer play, while ads are B2B with a clear buyer. Brands that invest in video ads spend $5,000 or more per production on actors, locations, lighting, sound, editing and much more. Those brands are the long-term target.
 
 **To test the idea, I started small.** Before going after the bigger fish, I needed proof. Small and medium businesses are more open to giving feedback, so they were the place to iterate on real reactions and collect testimonials before scaling up.
 
@@ -30,16 +30,16 @@ flowchart LR
     G -.-> E
 ```
 
-Voice-over, music, sound effects and the end card are added in post. I keep the decisions that matter: the concept, image approval before any video is generated, the final cut, and every message sent to a brand.
+**Note:** For consistency, each agent had their Evals to define what a "good" and "bad" results were. Also, specific Skills, for example, "post-prod-skill" to add Voice-over, music, sound effects and the end card. I was the "human in the loop," making the decisions that matter: concept and image approvals, the final cut, and every message sent to a brand.
 
 ## My Role
 - **Hands-on from the first day.** Before working for any brand, I re-made a proven holiday ad from a large fast-food chain. With a known-good target, every gap pointed at the step of the pipeline that caused it.
-- **Every error became an eval.** I logged each failure and turned it into an eval case and an acceptance criterion, which the pipeline used to check its own output in the next round. Knowledge compounded instead of starting from zero.
-- **Faster every round.** The rule was simple: each experiment had to beat the last one. The first ad took 3 days. A few rounds later, a new concept went from idea to cut in the same day. When one ad got slower, I added an earlier review step instead of accepting it.
+- **Every error became an eval.** I logged each failure and turned it into an eval case and an acceptance criterion, which the pipeline used to check its own output in the next round. **Knowledge compounded** instead of starting from zero.
+- **Faster every round.** The rule was simple: each experiment had to beat the last one and teach me something new. The first ad took over a week with bad result, then 3 days, and a few rounds later, a new concept went from idea to published in the same day with surprisingly good quality. 
 - **Cheap drafts, expensive finals.** Ideas were tested as low-resolution drafts, and full resolution was paid for only after approval. Draft costs kept going down as the rules removed retries.
 
 ## Going to the brands
-I screened 19 local businesses and kept the ones actively running video ads. Then I made ads for them for free and shared them with their decision makers: show the value first, ask later. TequePops received a Christmas trilogy (dinner, night and morning of the same family) and Parfait a Christmas spot. The feedback on quality was positive.
+I screened 19 local businesses and kept the ones actively running video ads. Then I made ads for them for free and shared them with their decision makers: show the value first, ask later. TequePops received a Christmas trilogy (dinner, night, and morning with the same family), and Parfait received a Christmas spot. The feedback on quality was positive.
 
 ## What I learned
 There is real potential here, and it grows every month as cheaper and better models launch. Production is no longer the hard part. The core is choosing the right brand and the style that matches its audience.
@@ -47,7 +47,7 @@ There is real potential here, and it grows every month as cheaper and better mod
 One signal points the way. Realistic scenes still feel slightly off, while productions a camera can't shoot (a jump into a volcano, the bottom of the ocean, creatures that don't exist) land much better. AI fits the productions that are expensive or impossible, not as a replacement for ordinary ones.
 
 ## Impact
-- **5 finished ads**, from 3 days to same day per ad.
+- **5 finished ads**, from over a week to same-day per ad.
 - **About $25 per finished 30-second ad**, against $5,000+ for a traditional production.
 - **Spec ads shared with 2 brands**, with positive feedback on quality.
 
