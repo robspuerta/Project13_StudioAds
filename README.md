@@ -72,8 +72,8 @@ One signal points the way. Realistic scenes still feel slightly off, while produ
 - **Spec ads shared with 2 brands**, with positive feedback on quality.
 
 <table>
-  <tr><th>Christmas dinner (TequePops)</th><th>Christmas night (TequePops)</th><th>Even aunt likes it (Parfait)</th></tr>
-  <tr><td><video src="https://github.com/user-attachments/assets/881d5188-d04b-4da7-b12d-8a94ce1749f5" width="250" controls></video></td><td><video src="https://github.com/user-attachments/assets/badfbc53-6a61-445d-8fd9-1519187d7b59" width="250" controls></video></td><td><video src="https://github.com/user-attachments/assets/f86126e0-1cfd-4583-a9dc-0917e3a02d48" width="250" controls></video></td></tr>
+  <tr><th width="33%">Christmas dinner (TequePops)</th><th width="33%">Christmas night (TequePops)</th><th width="33%">Even aunt likes it (Parfait)</th></tr>
+  <tr><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/881d5188-d04b-4da7-b12d-8a94ce1749f5" width="250" controls></video></td><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/badfbc53-6a61-445d-8fd9-1519187d7b59" width="250" controls></video></td><td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/f86126e0-1cfd-4583-a9dc-0917e3a02d48" width="250" controls></video></td></tr>
 </table>
 
 ---
