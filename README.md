@@ -71,5 +71,19 @@ One signal points the way. Realistic scenes still feel slightly off, while produ
 - **About $25 per finished 30-second ad**, against $5,000+ for a traditional production.
 - **Spec ads shared with 2 brands**, with positive feedback on quality.
 
+
+https://github.com/user-attachments/assets/881d5188-d04b-4da7-b12d-8a94ce1749f5
+
+
+https://github.com/user-attachments/assets/f86126e0-1cfd-4583-a9dc-0917e3a02d48
+
+
+
+https://github.com/user-attachments/assets/badfbc53-6a61-445d-8fd9-1519187d7b59
+
+
+
+
+
 ---
 [Back to Robin's profile](https://github.com/robspuerta)
